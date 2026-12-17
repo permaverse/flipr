@@ -1,5 +1,5 @@
-pandoc: 3.1.11
-pkgdown: 2.1.1
+pandoc: 3.8.3
+pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
   alternative: alternative.html
@@ -8,7 +8,7 @@ articles:
   flipr: flipr.html
   parallelization: parallelization.html
   plausibility: plausibility.html
-last_built: 2025-03-19T14:13Z
+last_built: 2026-12-17T16:14Z
 urls:
   reference: https://permaverse.github.io/flipr/reference
   article: https://permaverse.github.io/flipr/articles
